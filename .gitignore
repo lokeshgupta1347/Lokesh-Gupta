@@ -5,5 +5,9 @@
 !/Finova/
 !/Finova/**
 
+# Allow Learn&Build RAG
+!/Learn_Build RAG/
+!/Learn_Build RAG/**
+
 # Track gitignore itself
 !.gitignore
