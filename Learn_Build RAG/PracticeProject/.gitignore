@@ -1,0 +1,20 @@
+# Secrets (sabse important)
+.env
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Vector database (ingest.py se dobara ban jaata hai)
+rag_db/
+my_db/
+
+# VS Code settings
+.vscode/
+
+# Private documents (agar PDFs confidential hain)
+docs/
