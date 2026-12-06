@@ -1,2 +1,7 @@
 # Ignore all PDF files
 *.pdf
+
+.env
+venv/
+rag_db/
+my_db/
