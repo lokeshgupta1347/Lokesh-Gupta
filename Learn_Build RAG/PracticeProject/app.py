@@ -14,8 +14,8 @@ MAX_DISTANCE = 0.6          # cosine distance; above this = "not relevant" (tune
 MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-20b")
 
 # ---- Part 7 switches: set to False to get your original Part 6 behavior ----
-USE_HYBRID = True           # hybrid search + reranking (retrieval.py)
-USE_REWRITE = True          # rewrite follow-up questions using chat history
+USE_HYBRID = True        # hybrid search + reranking (retrieval.py)
+USE_REWRITE = True         # rewrite follow-up questions using chat history
 
 # ================== DATABASE ==================
 embed_fn = embedding_functions.SentenceTransformerEmbeddingFunction(

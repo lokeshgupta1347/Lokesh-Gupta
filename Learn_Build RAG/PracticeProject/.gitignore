@@ -1,5 +1,6 @@
 # Secrets (sabse important)
 .env
+eval_set.json
 
 # Python virtual environment
 venv/
