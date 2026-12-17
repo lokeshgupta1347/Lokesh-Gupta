@@ -9,5 +9,8 @@
 !/Learn_Build RAG/
 !/Learn_Build RAG/**
 
+!/Restaurant_AI_Agent/
+!/Restaurant_AI_Agent/**
+
 # Track gitignore itself
 !.gitignore
