@@ -1,0 +1,20 @@
+SINGLE AGENT                          MULTI-AGENT
+─────────────                         ───────────
+
+User Query                            User Query
+    │                                     │
+    ▼                                     ▼
+┌──────────────┐                  ┌──────────────┐
+│   ask_llm    │                  │ ask_manager  │  ← notes file
+│  (Groq LLM)  │                  │   (Groq)     │
+│              │                  └──┬───────┬───┘
+│ tools:       │                     │       │
+│  • search    │            delegate │       │ delegate
+│  • calc      │                     ▼       ▼
+└──────────────┘              ┌────────┐ ┌────────┐
+                              │ search │ │  math  │
+                              │  LLM   │ │  LLM   │
+                              │        │ │        │
+                              │ tool:  │ │ tool:  │
+                              │ search │ │  calc  │
+                              └────────┘ └────────┘

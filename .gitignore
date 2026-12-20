@@ -12,5 +12,8 @@
 !/Restaurant_AI_Agent/
 !/Restaurant_AI_Agent/**
 
+!/AI_Learnings/
+!/AI_Learnings/**
+
 # Track gitignore itself
 !.gitignore
