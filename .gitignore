@@ -15,5 +15,8 @@
 !/AI_Learnings/
 !/AI_Learnings/**
 
+!/Atlas Enterprise AI/
+!/Atlas Enterprise AI/**
+
 # Track gitignore itself
 !.gitignore
